@@ -1,0 +1,4 @@
+.git
+models
+__pycache__
+.env
